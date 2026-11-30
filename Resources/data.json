@@ -118193,6 +118193,17 @@
           "MinLevel": 20,
           "BallRestriction": "OnlyPremier",
           "Comment": "Three-Star Raid Boss (Tropical Paradise)"
+        },
+        {
+          "Start": "2026.12.02",
+          "LocalizedStart": true,
+          "End": "2026.12.09",
+          "HasEndTolerance": true,
+          "Type": "GOPass",
+          "MinIV": 1,
+          "MinLevel": 15,
+          "BallRestriction": "StandardMaster",
+          "Comment": "GO Pass Deluxe: Tropical Paradise"
         }
       ]
     },
