@@ -7782,6 +7782,17 @@
           "MinLevel": 20,
           "BallRestriction": "OnlyPremier",
           "Comment": "Super Mega Raid Boss (Clefable Super Mega Raid Day)"
+        },
+        {
+          "Start": "2026.12.01",
+          "LocalizedStart": true,
+          "End": "2026.12.01",
+          "HasEndTolerance": true,
+          "Type": "Raid",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "Three-Star Raid Boss"
         }
       ]
     },
@@ -25826,6 +25837,17 @@
           "Start": "2025.09.02",
           "LocalizedStart": true,
           "End": "2025.09.09",
+          "HasEndTolerance": true,
+          "Type": "Raid",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "One-Star Raid Boss"
+        },
+        {
+          "Start": "2026.12.01",
+          "LocalizedStart": true,
+          "End": "2026.12.01",
           "HasEndTolerance": true,
           "Type": "Raid",
           "MinIV": 1,
@@ -91879,6 +91901,17 @@
           "MinLevel": 20,
           "BallRestriction": "OnlyPremier",
           "Comment": "One-Star Raid Boss"
+        },
+        {
+          "Start": "2026.12.01",
+          "LocalizedStart": true,
+          "End": "2026.12.01",
+          "HasEndTolerance": true,
+          "Type": "Raid",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "One-Star Raid Boss"
         }
       ]
     },
@@ -98159,6 +98192,17 @@
           "MinLevel": 20,
           "BallRestriction": "OnlyPremier",
           "Comment": "One-Star Raid Boss (Powerful Potential)"
+        },
+        {
+          "Start": "2026.12.01",
+          "LocalizedStart": true,
+          "End": "2026.12.01",
+          "HasEndTolerance": true,
+          "Type": "Raid",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "One-Star Raid Boss"
         }
       ]
     },
@@ -118226,6 +118270,17 @@
           "MinLevel": 1,
           "BallRestriction": "StandardMaster",
           "Comment": "Slumbering Sands"
+        },
+        {
+          "Start": "2026.12.01",
+          "LocalizedStart": true,
+          "End": "2026.12.01",
+          "HasEndTolerance": true,
+          "Type": "Raid",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "One-Star Raid Boss"
         }
       ]
     },
@@ -119140,6 +119195,17 @@
           "MinLevel": 1,
           "BallRestriction": "StandardMasterNoSafari",
           "Comment": "Dynamax Trails"
+        },
+        {
+          "Start": "2026.12.01",
+          "LocalizedStart": true,
+          "End": "2026.12.01",
+          "HasEndTolerance": true,
+          "Type": "Raid",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "Three-Star Raid Boss"
         }
       ]
     },
@@ -127229,6 +127295,17 @@
           "Start": "2026.08.05",
           "LocalizedStart": true,
           "End": "2026.08.11",
+          "HasEndTolerance": true,
+          "Type": "Raid",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "Three-Star Raid Boss"
+        },
+        {
+          "Start": "2026.12.01",
+          "LocalizedStart": true,
+          "End": "2026.12.01",
           "HasEndTolerance": true,
           "Type": "Raid",
           "MinIV": 1,
