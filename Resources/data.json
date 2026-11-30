@@ -5434,6 +5434,17 @@
           "Comment": "One-Star Raid Boss (Twilight Wishes, No Costume)"
         },
         {
+          "Start": "2026.12.20",
+          "LocalizedStart": true,
+          "End": "2026.12.20",
+          "HasEndTolerance": true,
+          "Type": "Raid",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "One-Star Raid Boss (Pikachu\u0027s Indonesia Journey in Central Park Mall: 2026, No Costume)"
+        },
+        {
           "Start": "2027.04.11",
           "End": "2027.04.11",
           "HasEndTolerance": true,
@@ -12045,6 +12056,17 @@
           "MinLevel": 20,
           "BallRestriction": "OnlyPremier",
           "Comment": "Three-Star Raid Boss"
+        },
+        {
+          "Start": "2026.12.10",
+          "LocalizedStart": true,
+          "End": "2026.12.20",
+          "HasEndTolerance": true,
+          "Type": "Raid",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "Three-Star Raid Boss (Pikachu\u0027s Indonesia Journey in Central Park Mall: 2026)"
         }
       ]
     },
@@ -21472,6 +21494,17 @@
           "MinLevel": 8,
           "BallRestriction": "OnlyPremier",
           "Comment": "Team GO Rocket Grunt"
+        },
+        {
+          "Start": "2026.12.10",
+          "LocalizedStart": true,
+          "End": "2026.12.20",
+          "HasEndTolerance": true,
+          "Type": "Raid",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "Three-Star Raid Boss (Pikachu\u0027s Indonesia Journey in Central Park Mall: 2026)"
         }
       ]
     },
@@ -29136,6 +29169,17 @@
           "MinLevel": 20,
           "BallRestriction": "OnlyPremier",
           "Comment": "Mega Raid Boss (Pok\u00E9mon GO Fest 2026: Mega Finale, Skyline Roosts)"
+        },
+        {
+          "Start": "2026.12.10",
+          "LocalizedStart": true,
+          "End": "2026.12.20",
+          "HasEndTolerance": true,
+          "Type": "Raid",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "Three-Star Raid Boss (Pikachu\u0027s Indonesia Journey in Central Park Mall: 2026)"
         }
       ]
     },
