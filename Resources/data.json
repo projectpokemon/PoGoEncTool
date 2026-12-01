@@ -20022,6 +20022,17 @@
           "MinLevel": 8,
           "BallRestriction": "OnlyPremier",
           "Comment": "Team GO Rocket Grunt"
+        },
+        {
+          "Start": "2026.12.02",
+          "LocalizedStart": true,
+          "End": "2027.01.05",
+          "HasEndTolerance": true,
+          "Type": "RaidShadow",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "Three-Star Shadow Raid Boss"
         }
       ]
     },
@@ -29896,6 +29907,17 @@
           "MinLevel": 20,
           "BallRestriction": "OnlyPremier",
           "Comment": "Three-Star Raid Boss"
+        },
+        {
+          "Start": "2026.12.02",
+          "LocalizedStart": true,
+          "End": "2027.01.05",
+          "HasEndTolerance": true,
+          "Type": "RaidShadow",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "Three-Star Shadow Raid Boss"
         }
       ]
     },
@@ -34642,6 +34664,17 @@
           "MinLevel": 20,
           "BallRestriction": "OnlyPremier",
           "Comment": "One-Star Raid Boss"
+        },
+        {
+          "Start": "2026.12.02",
+          "LocalizedStart": true,
+          "End": "2027.01.05",
+          "HasEndTolerance": true,
+          "Type": "RaidShadow",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "One-Star Shadow Raid Boss"
         }
       ]
     },
@@ -55058,6 +55091,17 @@
           "MinLevel": 20,
           "BallRestriction": "OnlyPremier",
           "Comment": "Three-Star Shadow Raid Boss"
+        },
+        {
+          "Start": "2026.12.02",
+          "LocalizedStart": true,
+          "End": "2027.01.05",
+          "HasEndTolerance": true,
+          "Type": "RaidShadow",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "Three-Star Shadow Raid Boss"
         }
       ]
     },
@@ -69491,6 +69535,17 @@
           "Start": "2026.03.02",
           "LocalizedStart": true,
           "End": "2026.05.05",
+          "HasEndTolerance": true,
+          "Type": "RaidShadow",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "One-Star Shadow Raid Boss"
+        },
+        {
+          "Start": "2026.12.02",
+          "LocalizedStart": true,
+          "End": "2027.01.05",
           "HasEndTolerance": true,
           "Type": "RaidShadow",
           "MinIV": 1,
@@ -112041,6 +112096,17 @@
           "Start": "2026.05.06",
           "LocalizedStart": true,
           "End": "2026.06.01",
+          "HasEndTolerance": true,
+          "Type": "RaidShadow",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "One-Star Shadow Raid Boss"
+        },
+        {
+          "Start": "2026.12.02",
+          "LocalizedStart": true,
+          "End": "2027.01.05",
           "HasEndTolerance": true,
           "Type": "RaidShadow",
           "MinIV": 1,
