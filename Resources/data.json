@@ -39000,6 +39000,17 @@
           "MinLevel": 20,
           "BallRestriction": "OnlyPremier",
           "Comment": "Three-Star Raid Boss (Winter Holiday 2025, No Costume)"
+        },
+        {
+          "Start": "2026.12.28",
+          "LocalizedStart": true,
+          "End": "2026.12.28",
+          "HasEndTolerance": true,
+          "Type": "Raid",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "Three-Star Raid Boss (Winter Holiday 2026, No Costume)"
         }
       ]
     },
@@ -87223,7 +87234,19 @@
     {
       "Species": 465,
       "Available": true,
-      "Data": []
+      "Data": [
+        {
+          "Start": "2026.12.28",
+          "LocalizedStart": true,
+          "End": "2026.12.28",
+          "HasEndTolerance": true,
+          "Type": "Raid",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "Three-Star Raid Boss (Winter Holiday 2026, No Costume)"
+        }
+      ]
     },
     {
       "Species": 466,
@@ -113080,6 +113103,17 @@
           "MinLevel": 20,
           "BallRestriction": "OnlyPremier",
           "Comment": "One-Star Raid Boss"
+        },
+        {
+          "Start": "2026.12.28",
+          "LocalizedStart": true,
+          "End": "2026.12.28",
+          "HasEndTolerance": true,
+          "Type": "Raid",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "One-Star Raid Boss (Winter Holiday 2026, No Costume)"
         }
       ]
     },
@@ -116047,6 +116081,17 @@
           "MinLevel": 20,
           "BallRestriction": "OnlyPremier",
           "Comment": "Three-Star Raid Boss"
+        },
+        {
+          "Start": "2026.12.28",
+          "LocalizedStart": true,
+          "End": "2026.12.28",
+          "HasEndTolerance": true,
+          "Type": "Raid",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "Three-Star Raid Boss (Winter Holiday 2026, No Costume)"
         }
       ]
     },
@@ -123113,9 +123158,9 @@
           "Comment": "Gigantamax Journey"
         },
         {
-          "Start": "2026.07.15",
+          "Start": "2026.08.01",
           "LocalizedStart": true,
-          "End": "2026.07.15",
+          "End": "2026.08.01",
           "HasEndTolerance": true,
           "Type": "MaxBattle",
           "MinIV": 1,
@@ -124235,6 +124280,17 @@
           "MinLevel": 20,
           "BallRestriction": "OnlyPremier",
           "Comment": "One-Star Power Spot Boss"
+        },
+        {
+          "Start": "2026.12.28",
+          "LocalizedStart": true,
+          "End": "2026.12.28",
+          "HasEndTolerance": true,
+          "Type": "Raid",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "One-Star Raid Boss (Winter Holiday 2026, No Costume)"
         }
       ]
     },
@@ -124315,6 +124371,27 @@
           "MinLevel": 1,
           "BallRestriction": "StandardMaster",
           "Comment": "Winter Holiday 2025 Part 2"
+        },
+        {
+          "Start": "2026.12.22",
+          "LocalizedStart": true,
+          "End": "2026.12.28",
+          "HasEndTolerance": true,
+          "Type": "Raid",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "One-Star Raid Boss (Winter Holiday 2026)"
+        },
+        {
+          "Start": "2026.12.22",
+          "LocalizedStart": true,
+          "HasEndTolerance": true,
+          "Type": "Wild",
+          "MinIV": 0,
+          "MinLevel": 1,
+          "BallRestriction": "StandardMaster",
+          "Comment": "Winter Holiday 2026"
         }
       ]
     },
@@ -129957,7 +130034,19 @@
     {
       "Species": 980,
       "Available": true,
-      "Data": []
+      "Data": [
+        {
+          "Start": "2026.12.28",
+          "LocalizedStart": true,
+          "End": "2026.12.28",
+          "HasEndTolerance": true,
+          "Type": "Raid",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "Three-Star Raid Boss (Winter Holiday 2026, No Costume)"
+        }
+      ]
     },
     {
       "Species": 982,
