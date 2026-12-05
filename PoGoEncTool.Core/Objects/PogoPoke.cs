@@ -73,12 +73,25 @@ public class PogoPoke : IComparable, ISpeciesForm
                 continue;
             }
 
-            if (app.End?.CompareTo(app.Start) == -1)
+            // date checks
+            if (app.End?.CompareTo(app.Start) < 0)
                 yield return Fail("End Date before Start Date");
-            if (app.Start?.CompareTo(new PogoDate(2016, 7, 6)) == -1)
-                yield return Fail("Start Date year is before Pokémon GO's release");
+            if (app.Start?.CompareTo(new PogoDate(2016, 7, 6)) < 0)
+                yield return Fail("Start Date is before Pokémon GO's release");
+
+            // comment checks
+            if (app.Comment.Length == 0)
+                yield return Fail("Comment is missing");
             if (app.Comment.StartsWith("-Star"))
                 yield return Fail("Comment does not denote Raid Boss tier");
+
+            // property checks
+            if (app.MinIV is < 0 or > 15)
+                yield return Fail("Min IV is out of range [0-15]");
+            if (app.MinLevel is < 1 or > 50)
+                yield return Fail("Min Level is out of range [1-50]");
+            if (app.BallRestriction == PogoBallRestriction.None)
+                yield return Fail("Invalid BallRestriction value");
             continue;
 
             string Fail(string msg) => $"{msg}: {(Species) Species}-{Form} -- appear[{i}] {app}";
