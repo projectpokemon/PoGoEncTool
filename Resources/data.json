@@ -9510,13 +9510,13 @@
         {
           "Start": "2026.12.01",
           "LocalizedStart": true,
-          "End": "2026.12.07",
+          "End": "2026.12.08",
           "HasEndTolerance": true,
           "Type": "Raid",
           "MinIV": 1,
           "MinLevel": 20,
           "BallRestriction": "OnlyPremier",
-          "Comment": "One-Star Raid Boss (Tropical Paradise)"
+          "Comment": "One-Star Raid Boss"
         }
       ]
     },
@@ -17925,6 +17925,17 @@
           "MinLevel": 20,
           "BallRestriction": "OnlyPremier",
           "Comment": "One-Star Raid Boss (Water Festival 2025)"
+        },
+        {
+          "Start": "2026.12.08",
+          "LocalizedStart": true,
+          "End": "2026.12.08",
+          "HasEndTolerance": true,
+          "Type": "Raid",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "One-Star Raid Boss"
         }
       ]
     },
@@ -21428,6 +21439,17 @@
           "BallRestriction": "OnlyPremier",
           "IsAlwaysSpecialTrade": true,
           "Comment": "Three-Star Raid Boss (SF Raids! \u2013 Dolores Park)"
+        },
+        {
+          "Start": "2026.12.08",
+          "LocalizedStart": true,
+          "End": "2026.12.08",
+          "HasEndTolerance": true,
+          "Type": "Raid",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "Three-Star Raid Boss"
         }
       ]
     },
@@ -24176,6 +24198,17 @@
           "MinLevel": 20,
           "BallRestriction": "OnlyPremier",
           "Comment": "Three-Star Raid Boss"
+        },
+        {
+          "Start": "2026.12.08",
+          "LocalizedStart": true,
+          "End": "2026.12.08",
+          "HasEndTolerance": true,
+          "Type": "Raid",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "Three-Star Raid Boss"
         }
       ]
     },
@@ -24778,6 +24811,17 @@
           "MinLevel": 8,
           "BallRestriction": "OnlyPremier",
           "Comment": "Team GO Rocket Grunt"
+        },
+        {
+          "Start": "2026.12.08",
+          "LocalizedStart": true,
+          "End": "2026.12.08",
+          "HasEndTolerance": true,
+          "Type": "Raid",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "One-Star Raid Boss"
         }
       ]
     },
@@ -81485,6 +81529,17 @@
           "MinLevel": 20,
           "BallRestriction": "OnlyPremier",
           "Comment": "One-Star Raid Boss (Fashion Raid Day, No Costume)"
+        },
+        {
+          "Start": "2026.12.08",
+          "LocalizedStart": true,
+          "End": "2026.12.08",
+          "HasEndTolerance": true,
+          "Type": "Raid",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "One-Star Raid Boss"
         }
       ]
     },
@@ -85196,6 +85251,17 @@
           "Start": "2026.03.25",
           "LocalizedStart": true,
           "End": "2026.03.31",
+          "HasEndTolerance": true,
+          "Type": "Raid",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "Three-Star Raid Boss"
+        },
+        {
+          "Start": "2026.12.08",
+          "LocalizedStart": true,
+          "End": "2026.12.08",
           "HasEndTolerance": true,
           "Type": "Raid",
           "MinIV": 1,
@@ -127037,17 +127103,6 @@
         },
         {
           "Start": "2026.12.02",
-          "LocalizedStart": true,
-          "End": "2026.12.08",
-          "HasEndTolerance": true,
-          "Type": "Raid",
-          "MinIV": 1,
-          "MinLevel": 20,
-          "BallRestriction": "OnlyPremier",
-          "Comment": "Five-Star Raid Boss"
-        },
-        {
-          "Start": "2026.12.09",
           "LocalizedStart": true,
           "End": "2026.12.15",
           "HasEndTolerance": true,
