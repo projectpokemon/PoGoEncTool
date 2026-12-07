@@ -115,6 +115,14 @@ public static class BulkActions
         _ => throw new System.ArgumentOutOfRangeException(nameof(tier)),
     };
 
+    private static byte GetUnownForm(char form) => form switch
+    {
+        '!' => 26,
+        '?' => 27,
+        _ when char.IsLetter(form) => (byte)(char.ToUpper(form) - 65),
+        _ => throw new System.ArgumentOutOfRangeException(nameof(form)),
+    };
+
     public static void AddMonthlyRaidBosses(PogoEncounterList list)
     {
         var bosses = new List<(ushort Species, byte Form, PogoShiny Shiny, PogoDate Start, PogoDate End, MegaType Mega)>
