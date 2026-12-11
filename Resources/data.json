@@ -117833,6 +117833,25 @@
     },
     {
       "Species": 774,
+      "Form": 7,
+      "Available": true,
+      "Data": [
+        {
+          "Start": "2026.12.11",
+          "LocalizedStart": true,
+          "End": "2026.12.16",
+          "HasEndTolerance": true,
+          "Shiny": "Never",
+          "Type": "Wild",
+          "MinIV": 0,
+          "MinLevel": 1,
+          "BallRestriction": "StandardMaster",
+          "Comment": "Minior Shower (Geminids 2026)"
+        }
+      ]
+    },
+    {
+      "Species": 774,
       "Form": 9,
       "Available": true,
       "Data": [
@@ -117847,6 +117866,18 @@
           "MinLevel": 1,
           "BallRestriction": "StandardMasterNoSafari",
           "Comment": "Minior Shower (Leonids 2026)"
+        },
+        {
+          "Start": "2026.12.11",
+          "LocalizedStart": true,
+          "End": "2026.12.16",
+          "HasEndTolerance": true,
+          "Shiny": "Never",
+          "Type": "Wild",
+          "MinIV": 0,
+          "MinLevel": 1,
+          "BallRestriction": "StandardMaster",
+          "Comment": "Minior Shower (Geminids 2026)"
         }
       ]
     },
@@ -117878,6 +117909,37 @@
           "MinLevel": 1,
           "BallRestriction": "StandardMasterNoSafari",
           "Comment": "Minior Shower (Leonids 2026)"
+        },
+        {
+          "Start": "2026.12.11",
+          "LocalizedStart": true,
+          "End": "2026.12.16",
+          "HasEndTolerance": true,
+          "Shiny": "Never",
+          "Type": "Wild",
+          "MinIV": 0,
+          "MinLevel": 1,
+          "BallRestriction": "StandardMaster",
+          "Comment": "Minior Shower (Geminids 2026)"
+        }
+      ]
+    },
+    {
+      "Species": 774,
+      "Form": 11,
+      "Available": true,
+      "Data": [
+        {
+          "Start": "2026.12.11",
+          "LocalizedStart": true,
+          "End": "2026.12.16",
+          "HasEndTolerance": true,
+          "Shiny": "Never",
+          "Type": "Wild",
+          "MinIV": 0,
+          "MinLevel": 1,
+          "BallRestriction": "StandardMaster",
+          "Comment": "Minior Shower (Geminids 2026)"
         }
       ]
     },
