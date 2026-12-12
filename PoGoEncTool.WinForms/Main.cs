@@ -380,7 +380,7 @@ public partial class Main : Form
     {
         var names = GameInfo.Strings.Species;
         var species = CB_Species.Items;
-        var list = new List<string>();
+        var result = new List<string>();
         const string filter = "";
 
         for (int i = 1; i < species.Count; i++)
@@ -396,7 +396,7 @@ public partial class Main : Form
 
                 var form = forms.Length == 1 ? string.Empty : f == 0 ? $" ({forms[f]})" : $"-{f} ({forms[f]})";
                 var name = $"{i:0000} {names[current.Species]}{form}";
-                list.Add(name);
+                result.Add(name);
 
                 foreach (var enc in current.Data)
                 {
@@ -435,21 +435,27 @@ public partial class Main : Form
                     };
 
                     var line = $"{start} - {end} | {type, -16} | {shiny, -13} | {gender, -14} | Level: {enc.MinLevel, -2} | IV: {enc.MinIV, -2} | {enc.Comment}";
-                    list.Add(line);
+                    result.Add(line);
                 }
 
-                list.Add("");
+                result.Add("");
             }
         }
 
-        var path = Path.Combine(Directory.GetCurrentDirectory(), "encounter_dump.txt");
-        File.WriteAllLines(path, list);
+        var destEncounters = Path.Combine(Directory.GetCurrentDirectory(), "encounter_detail_dump.txt");
+        File.WriteAllLines(destEncounters, result);
+
+        var comments = Entries.Data.SelectMany(z => z.Data.Select(z => z.Comment)).Distinct().ToList();
+        comments.Sort();
+
+        var destComments = Path.Combine(Directory.GetCurrentDirectory(), "encounter_comment_dump.txt");
+        File.WriteAllLines(destComments, comments);
 
         // start explorer process
         var psi = new ProcessStartInfo
         {
             FileName = "explorer.exe",
-            Arguments = $"/select,\"{path}\"",
+            Arguments = $"/select,\"{destEncounters}\"",
             UseShellExecute = true,
         };
         Process.Start(psi);
