@@ -276,6 +276,7 @@ public static class BulkActions
             Growlithe when form == 0 => 1,
             Abra => 1,
             Machop => 2,
+            Slowpoke when form == 0 => 1, // verify
             Gastly => 1,
             Krabby => 1,
             Hitmonlee => 3,
@@ -311,6 +312,7 @@ public static class BulkActions
             Deino => 3,
             Espurr => 2,
             Inkay => 1,
+            Mareanie => 1, // verify
             Bounsweet => 1,
             Passimian => 3,
             Drampa => 3,

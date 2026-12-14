@@ -15502,6 +15502,16 @@
           "MinLevel": 20,
           "BallRestriction": "OnlyPremier",
           "Comment": "One-Star Shadow Raid Boss"
+        },
+        {
+          "Start": "2027.01.11",
+          "LocalizedStart": true,
+          "HasEndTolerance": true,
+          "Type": "MaxBattle",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "One-Star Power Spot Boss"
         }
       ]
     },
@@ -48294,6 +48304,17 @@
           "MinLevel": 20,
           "BallRestriction": "OnlyPremier",
           "Comment": "Mega Raid Boss (Pok\u00E9mon GO Fest 2026: Mega Finale, Iron Frostworks)"
+        },
+        {
+          "Start": "2027.01.27",
+          "LocalizedStart": true,
+          "End": "2027.02.02",
+          "HasEndTolerance": true,
+          "Type": "Raid",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "Mega Raid Boss"
         }
       ]
     },
@@ -55884,6 +55905,17 @@
           "MinLevel": 20,
           "BallRestriction": "OnlyPremier",
           "Comment": "Five-Star Raid Boss (Pok\u00E9mon GO Fest 2026: Global)"
+        },
+        {
+          "Start": "2027.01.20",
+          "LocalizedStart": true,
+          "End": "2027.01.26",
+          "HasEndTolerance": true,
+          "Type": "Raid",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "Five-Star Raid Boss"
         }
       ]
     },
@@ -56249,6 +56281,17 @@
           "MinLevel": 20,
           "BallRestriction": "OnlyPremier",
           "Comment": "Five-Star Raid Boss (Pok\u00E9mon GO Fest 2026: Global)"
+        },
+        {
+          "Start": "2027.01.20",
+          "LocalizedStart": true,
+          "End": "2027.01.26",
+          "HasEndTolerance": true,
+          "Type": "Raid",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "Five-Star Raid Boss"
         }
       ]
     },
@@ -56614,6 +56657,17 @@
           "MinLevel": 20,
           "BallRestriction": "OnlyPremier",
           "Comment": "Five-Star Raid Boss (Pok\u00E9mon GO Fest 2026: Global)"
+        },
+        {
+          "Start": "2027.01.20",
+          "LocalizedStart": true,
+          "End": "2027.01.26",
+          "HasEndTolerance": true,
+          "Type": "Raid",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "Five-Star Raid Boss"
         }
       ]
     },
@@ -65001,6 +65055,17 @@
           "MinLevel": 1,
           "BallRestriction": "StandardMaster",
           "Comment": "Into the Wild 2026"
+        },
+        {
+          "Start": "2027.01.20",
+          "LocalizedStart": true,
+          "End": "2027.01.26",
+          "HasEndTolerance": true,
+          "Type": "Raid",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "Mega Raid Boss"
         }
       ]
     },
@@ -77285,6 +77350,17 @@
           "MinLevel": 20,
           "BallRestriction": "OnlyPremier",
           "Comment": "Five-Star Raid Boss"
+        },
+        {
+          "Start": "2027.01.13",
+          "LocalizedStart": true,
+          "End": "2027.01.19",
+          "HasEndTolerance": true,
+          "Type": "Raid",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "Mega Raid Boss"
         }
       ]
     },
@@ -77790,6 +77866,17 @@
           "MinLevel": 20,
           "BallRestriction": "OnlyPremier",
           "Comment": "Five-Star Raid Boss"
+        },
+        {
+          "Start": "2027.01.06",
+          "LocalizedStart": true,
+          "End": "2027.01.12",
+          "HasEndTolerance": true,
+          "Type": "Raid",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "Mega Raid Boss"
         }
       ]
     },
@@ -88631,6 +88718,17 @@
           "MinLevel": 20,
           "BallRestriction": "StandardMaster",
           "Comment": "Reward Encounter (GO Battle League: Daydream Destinations)"
+        },
+        {
+          "Start": "2027.01.06",
+          "LocalizedStart": true,
+          "End": "2027.02.02",
+          "HasEndTolerance": true,
+          "Type": "RaidShadow",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "Five-Star Shadow Raid Boss"
         }
       ]
     },
@@ -106705,6 +106803,17 @@
           "BallRestriction": "OnlyPremier",
           "IsFeaturedGOWildArea": true,
           "Comment": "Five-Star Raid Boss (Pok\u00E9mon GO Wild Area 2026: Global, Day 2)"
+        },
+        {
+          "Start": "2027.01.27",
+          "LocalizedStart": true,
+          "End": "2027.02.02",
+          "HasEndTolerance": true,
+          "Type": "Raid",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "Five-Star Raid Boss"
         }
       ]
     },
@@ -116616,6 +116725,16 @@
           "MinLevel": 20,
           "BallRestriction": "OnlyPremier",
           "Comment": "One-Star Raid Boss (Final Strike: GO Battle Week)"
+        },
+        {
+          "Start": "2027.01.18",
+          "LocalizedStart": true,
+          "HasEndTolerance": true,
+          "Type": "MaxBattle",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "One-Star Power Spot Boss"
         }
       ]
     },
