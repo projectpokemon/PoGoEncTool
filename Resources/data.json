@@ -11376,6 +11376,17 @@
           "MinLevel": 20,
           "BallRestriction": "OnlyPremier",
           "Comment": "One-Star Raid Boss"
+        },
+        {
+          "Start": "2026.12.16",
+          "LocalizedStart": true,
+          "End": "2026.12.22",
+          "HasEndTolerance": true,
+          "Type": "Raid",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "One-Star Raid Boss"
         }
       ]
     },
@@ -14737,7 +14748,19 @@
       "Species": 76,
       "Form": 1,
       "Available": true,
-      "Data": []
+      "Data": [
+        {
+          "Start": "2026.12.16",
+          "LocalizedStart": true,
+          "End": "2026.12.22",
+          "HasEndTolerance": true,
+          "Type": "Raid",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "Three-Star Raid Boss"
+        }
+      ]
     },
     {
       "Species": 77,
@@ -16427,6 +16450,17 @@
           "MinLevel": 20,
           "BallRestriction": "OnlyPremier",
           "Comment": "Three-Star Raid Boss (High Voltage)"
+        },
+        {
+          "Start": "2026.12.16",
+          "LocalizedStart": true,
+          "End": "2026.12.22",
+          "HasEndTolerance": true,
+          "Type": "Raid",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "Three-Star Raid Boss"
         }
       ]
     },
@@ -22324,6 +22358,17 @@
           "Start": "2026.11.16",
           "LocalizedStart": true,
           "End": "2026.11.24",
+          "HasEndTolerance": true,
+          "Type": "Raid",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "Three-Star Raid Boss"
+        },
+        {
+          "Start": "2026.12.16",
+          "LocalizedStart": true,
+          "End": "2026.12.22",
           "HasEndTolerance": true,
           "Type": "Raid",
           "MinIV": 1,
@@ -84336,6 +84381,17 @@
           "MinLevel": 20,
           "BallRestriction": "OnlyPremier",
           "Comment": "One-Star Raid Boss"
+        },
+        {
+          "Start": "2026.12.16",
+          "LocalizedStart": true,
+          "End": "2026.12.22",
+          "HasEndTolerance": true,
+          "Type": "Raid",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "One-Star Raid Boss"
         }
       ]
     },
@@ -112172,6 +112228,17 @@
           "MinLevel": 8,
           "BallRestriction": "OnlyPremier",
           "Comment": "Team GO Rocket Grunt"
+        },
+        {
+          "Start": "2026.12.16",
+          "LocalizedStart": true,
+          "End": "2026.12.22",
+          "HasEndTolerance": true,
+          "Type": "Raid",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "One-Star Raid Boss"
         }
       ]
     },
@@ -112714,6 +112781,17 @@
           "Start": "2026.04.01",
           "LocalizedStart": true,
           "End": "2026.04.07",
+          "HasEndTolerance": true,
+          "Type": "Raid",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "One-Star Raid Boss"
+        },
+        {
+          "Start": "2026.12.16",
+          "LocalizedStart": true,
+          "End": "2026.12.22",
           "HasEndTolerance": true,
           "Type": "Raid",
           "MinIV": 1,
