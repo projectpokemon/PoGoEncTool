@@ -128667,6 +128667,17 @@
           "MinLevel": 1,
           "BallRestriction": "StandardMaster",
           "Comment": "Pok\u00E9mon GO Fest 2026: Copenhagen"
+        },
+        {
+          "Start": "2027.01.16",
+          "LocalizedStart": true,
+          "End": "2027.01.16",
+          "HasEndTolerance": true,
+          "Type": "Wild",
+          "MinIV": 0,
+          "MinLevel": 1,
+          "BallRestriction": "StandardMaster",
+          "Comment": "January 2027 Community Day"
         }
       ]
     },
