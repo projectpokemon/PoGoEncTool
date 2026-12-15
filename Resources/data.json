@@ -125208,6 +125208,16 @@
           "MinLevel": 1,
           "BallRestriction": "StandardMaster",
           "Comment": "Well Armed (Global Challenge Reward)"
+        },
+        {
+          "Start": "2027.01.05",
+          "LocalizedStart": true,
+          "HasEndTolerance": true,
+          "Type": "Wild",
+          "MinIV": 0,
+          "MinLevel": 1,
+          "BallRestriction": "StandardMaster",
+          "Comment": "Winter Marathon: Warming Up"
         }
       ]
     },
