@@ -87140,7 +87140,19 @@
     {
       "Species": 478,
       "Available": true,
-      "Data": []
+      "Data": [
+        {
+          "Start": "2027.01.09",
+          "LocalizedStart": true,
+          "End": "2027.01.09",
+          "HasEndTolerance": true,
+          "Type": "Raid",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "Super Mega Raid Boss (Froslass Super Mega Raid Day)"
+        }
+      ]
     },
     {
       "Species": 479,
