@@ -100211,6 +100211,18 @@
           "MinLevel": 20,
           "BallRestriction": "OnlyPremier",
           "Comment": "One-Star Raid Boss (Tropical Paradise)"
+        },
+        {
+          "Start": "2027.01.22",
+          "LocalizedStart": true,
+          "End": "2027.01.25",
+          "HasEndTolerance": true,
+          "Gender": "MaleOnly",
+          "Type": "Wild",
+          "MinIV": 0,
+          "MinLevel": 1,
+          "BallRestriction": "StandardMaster",
+          "Comment": "Rainy Lure Module (Gone Fishing)"
         }
       ]
     },
@@ -116668,6 +116680,23 @@
       "Data": []
     },
     {
+      "Species": 746,
+      "Available": true,
+      "Data": [
+        {
+          "Start": "2027.01.19",
+          "LocalizedStart": true,
+          "HasEndTolerance": true,
+          "Shiny": "Never",
+          "Type": "PartyPlay",
+          "MinIV": 1,
+          "MinLevel": 15,
+          "BallRestriction": "StandardMaster",
+          "Comment": "Gone Fishing"
+        }
+      ]
+    },
+    {
       "Species": 747,
       "Available": true,
       "Data": [
@@ -118029,6 +118058,17 @@
           "MinLevel": 15,
           "BallRestriction": "StandardMaster",
           "Comment": "GO Pass Deluxe: Tropical Paradise"
+        },
+        {
+          "Start": "2027.01.19",
+          "LocalizedStart": true,
+          "End": "2027.01.25",
+          "HasEndTolerance": true,
+          "Type": "Raid",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "Three-Star Raid Boss (Gone Fishing)"
         },
         {
           "Start": "2027.02.19",
@@ -129942,6 +129982,17 @@
           "MinLevel": 20,
           "BallRestriction": "OnlyPremier",
           "Comment": "Three-Star Raid Boss"
+        },
+        {
+          "Start": "2027.01.19",
+          "LocalizedStart": true,
+          "End": "2027.01.25",
+          "HasEndTolerance": true,
+          "Type": "Raid",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "Three-Star Raid Boss (Gone Fishing)"
         }
       ]
     },
@@ -130008,6 +130059,17 @@
           "MinLevel": 20,
           "BallRestriction": "OnlyPremier",
           "Comment": "One-Star Raid Boss (Ultra Unlock 2026: Water Festival)"
+        },
+        {
+          "Start": "2027.01.19",
+          "LocalizedStart": true,
+          "End": "2027.01.25",
+          "HasEndTolerance": true,
+          "Type": "Raid",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "One-Star Raid Boss (Gone Fishing)"
         }
       ]
     },
@@ -130075,6 +130137,17 @@
           "MinLevel": 20,
           "BallRestriction": "OnlyPremier",
           "Comment": "One-Star Raid Boss (Ultra Unlock 2026: Water Festival)"
+        },
+        {
+          "Start": "2027.01.19",
+          "LocalizedStart": true,
+          "End": "2027.01.25",
+          "HasEndTolerance": true,
+          "Type": "Raid",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "One-Star Raid Boss (Gone Fishing)"
         }
       ]
     },
@@ -130142,6 +130215,17 @@
           "MinLevel": 20,
           "BallRestriction": "OnlyPremier",
           "Comment": "One-Star Raid Boss (Ultra Unlock 2026: Water Festival)"
+        },
+        {
+          "Start": "2027.01.19",
+          "LocalizedStart": true,
+          "End": "2027.01.25",
+          "HasEndTolerance": true,
+          "Type": "Raid",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "One-Star Raid Boss (Gone Fishing)"
         }
       ]
     },
