@@ -272,7 +272,7 @@ public static class BulkActions
             Squirtle => 1,
             Caterpie => 1,
             Pikachu => 1,
-            Sandshrew when form == 1 => 1, // verify
+            Sandshrew when form == 1 => 2,
             Growlithe when form == 0 => 1,
             Abra => 1,
             Machop => 2,

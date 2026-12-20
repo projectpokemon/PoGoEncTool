@@ -83,7 +83,7 @@ public class PogoPoke : IComparable, ISpeciesForm
             if (app.Comment.Length == 0)
                 yield return Fail("Comment is missing");
             if (app.Comment.StartsWith("-Star"))
-                yield return Fail("Comment does not denote Raid Boss tier");
+                yield return Fail("Comment does not denote tier for Raid Boss or Power Spot Boss");
 
             // property checks
             if (app.MinIV is < 0 or > 15)
