@@ -124934,6 +124934,18 @@
           "MinLevel": 1,
           "BallRestriction": "StandardMasterNoSafari",
           "Comment": "Dynamax Trails"
+        },
+        {
+          "Start": "2027.01.23",
+          "LocalizedStart": true,
+          "End": "2027.01.23",
+          "HasEndTolerance": true,
+          "Type": "MaxBattle",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "IsGigantamax": true,
+          "Comment": "Six-Star Power Spot Boss (Gigantamax Toxtricity Max Battle Day)"
         }
       ]
     },
@@ -125103,6 +125115,18 @@
           "MinLevel": 1,
           "BallRestriction": "StandardMasterNoSafari",
           "Comment": "Dynamax Trails"
+        },
+        {
+          "Start": "2027.01.23",
+          "LocalizedStart": true,
+          "End": "2027.01.23",
+          "HasEndTolerance": true,
+          "Type": "MaxBattle",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "IsGigantamax": true,
+          "Comment": "Six-Star Power Spot Boss (Gigantamax Toxtricity Max Battle Day)"
         }
       ]
     },
