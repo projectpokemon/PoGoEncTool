@@ -107110,6 +107110,15 @@
           "BallRestriction": "OnlyPremier",
           "IsFeaturedGOWildArea": true,
           "Comment": "Five-Star Raid Boss (Pok\u00E9mon GO Wild Area 2026: Global, Day 1)"
+        },
+        {
+          "Start": "2026.12.23",
+          "HasEndTolerance": true,
+          "Type": "TimedResearch",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlySafari",
+          "Comment": "Timed Research"
         }
       ]
     },
@@ -107768,6 +107777,15 @@
           "BallRestriction": "OnlyPremier",
           "IsFeaturedGOWildArea": true,
           "Comment": "Five-Star Raid Boss (Pok\u00E9mon GO Wild Area 2026: Global)"
+        },
+        {
+          "Start": "2026.12.23",
+          "HasEndTolerance": true,
+          "Type": "TimedResearch",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlySafari",
+          "Comment": "Timed Research"
         }
       ]
     },
