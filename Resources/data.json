@@ -5536,6 +5536,17 @@
           "Comment": "Three-Star Raid Boss"
         },
         {
+          "Start": "2026.12.29",
+          "LocalizedStart": true,
+          "End": "2026.12.29",
+          "HasEndTolerance": true,
+          "Type": "Raid",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "Three-Star Raid Boss"
+        },
+        {
           "Start": "2027.02.19",
           "LocalizedStart": true,
           "End": "2027.02.21",
@@ -10997,6 +11008,17 @@
           "MinLevel": 20,
           "BallRestriction": "OnlyPremier",
           "Comment": "Three-Star Shadow Raid Boss"
+        },
+        {
+          "Start": "2026.12.29",
+          "LocalizedStart": true,
+          "End": "2026.12.29",
+          "HasEndTolerance": true,
+          "Type": "Raid",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "Three-Star Raid Boss"
         }
       ]
     },
@@ -12830,6 +12852,17 @@
           "MinLevel": 20,
           "BallRestriction": "OnlyPremier",
           "Comment": "One-Star Shadow Raid Boss"
+        },
+        {
+          "Start": "2026.12.29",
+          "LocalizedStart": true,
+          "End": "2026.12.29",
+          "HasEndTolerance": true,
+          "Type": "Raid",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "One-Star Raid Boss"
         }
       ]
     },
@@ -72859,6 +72892,17 @@
           "MinLevel": 8,
           "BallRestriction": "OnlyPremier",
           "Comment": "Team GO Rocket Grunt"
+        },
+        {
+          "Start": "2026.12.29",
+          "LocalizedStart": true,
+          "End": "2026.12.29",
+          "HasEndTolerance": true,
+          "Type": "Raid",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "Three-Star Raid Boss"
         }
       ]
     },
@@ -111266,6 +111310,17 @@
           "MinLevel": 20,
           "BallRestriction": "OnlyPremier",
           "Comment": "Two-Star Power Spot Boss"
+        },
+        {
+          "Start": "2026.12.29",
+          "LocalizedStart": true,
+          "End": "2026.12.29",
+          "HasEndTolerance": true,
+          "Type": "Raid",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "One-Star Raid Boss"
         }
       ]
     },
@@ -113957,6 +114012,17 @@
           "Start": "2024.08.21",
           "LocalizedStart": true,
           "End": "2024.09.03",
+          "HasEndTolerance": true,
+          "Type": "Raid",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "One-Star Raid Boss"
+        },
+        {
+          "Start": "2026.12.29",
+          "LocalizedStart": true,
+          "End": "2026.12.29",
           "HasEndTolerance": true,
           "Type": "Raid",
           "MinIV": 1,
@@ -128683,6 +128749,18 @@
           "MinLevel": 1,
           "BallRestriction": "StandardMaster",
           "Comment": "Journey to Paldea"
+        },
+        {
+          "Start": "2026.12.29",
+          "LocalizedStart": true,
+          "End": "2026.12.29",
+          "HasEndTolerance": true,
+          "Shiny": "Never",
+          "Type": "Raid",
+          "MinIV": 1,
+          "MinLevel": 20,
+          "BallRestriction": "OnlyPremier",
+          "Comment": "One-Star Raid Boss"
         }
       ]
     },
